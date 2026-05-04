@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: taskflow
+    env: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        value:MONGODB_URI=mongodb+srv://taskuser:task123@cluster0.n6ynzqk.mongodb.net/taskmanager?retryWrites=true&w=majority
+      - key: JWT_SECRET
+        value: your_secret_key
